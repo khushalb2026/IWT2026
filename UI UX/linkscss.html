@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1, initial-scale=1.0">
+    <title>Links in css</title>
+    <style>
+        /*unvisited link */
+        a:link{background-color: chocolate;}
+        /*visited link*/
+        a:visited{color: green;}
+        /*mouse over link*/
+        a:hover{color: hotpink;} /* hover is also called psedo class  jab mouse ko link pe move karoge toh pink color show hoga */
+        /*selected link*/
+        a:active{color: blue;} /* jab  link ko click/active karoge taab blue color dikhega*/
+
+
+          
+        .parent p{color:red;}
+        div p{color: purple;}
+        div>p{color: green;}    /* (>)this is used for child tag inside the div tag   b 
+        d */
+    </style> 
+    
+</head>
+<body>
+    <a href="cssTypes.html" target="_blank">Welcome to Chitkara University</a>
+
+    <div class="parent">
+        <p>Child paragraph</p>
+    </div>
+
+    <div>
+        <section>
+            <p>Paragraph inside section inside div </p>
+        </section>
+    </div>
+
+
+
+    <div>
+        <p>Direct child paragraph</p>
+        <section>
+            <p>Nested paragraph</p>
+        </section>
+    </div>
+</body>
+</html>

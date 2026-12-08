@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../pics"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "UI UX"
+	}
+}

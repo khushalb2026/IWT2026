@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #p5::first-letter{ /*::first-letter will add */
+            color:red;
+            font-size: 35px;
+            font-weight: bold;
+        }
+        #p::first-line{ /*::first-letter will add */
+            color:red;
+            font-size: 35px;
+            font-weight: bold;
+        }
+        #p2::before{
+            content:"Note: ";
+            color:red;
+            font-weight:bold;
+        }
+        #p3::after{
+            content:"✅";
+            color:green;
+            font-weight: bold;
+        }
+        input::placeholder{
+            color:chocolate;
+            font-style:italic;
+        }
+        #p4::selection{
+            background-color: purple;
+            color: pink;
+        }
+    </style>
+</head>
+<body>
+    <p id="p5">Welcome to CSS programming.</p>
+    <p id="p">CSS is used to style web pages</p>
+    <p id="p2">On 28 november there is LAC exam.</p>
+    <p id="p3">What is your Name</p>
+    <input type="text" placeholder="Enter your email">
+    <p id="p4">Select this text using your mouse</p>
+</body>
+</html>

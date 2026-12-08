@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display:flex;
+            align-items: center;
+            background-color: pink;
+            flex-wrap: wrap-reverse;
+            /*flex-flow: row-reverse wrap-reverse; use this instead of flex-wrap and flex-direction*/
+           /* flex-direction: row; by default*/
+           
+                        
+           /* flex-direction: column;*/
+           /* flex-direction: column-reverse;*/
+           align-content: space-between;
+           
+        }
+        .box{
+            background-color: brown;
+            color: white;
+            padding: 20px;
+            margin: 10px;
+        }
+        .box1{flex-grow: 1;}
+        .box2{flex-grow: 8;}
+        .box3{flex-grow:2;}
+        .box4{flex-shrink: 3;}
+    </style>
+</head>
+<body>
+    <b>HTML</b><br>
+    <div class="container" >
+        <div class="box box1" style="order: 3; " >Box 1</div>
+        <div class="box box3" style="order: 2; ">Box 2</div>
+        <div class="box box2" style="order: 4;">Box 3</div>
+        <div class="box box4" style="order: 1;">Box 4</div>
+
+        
+    </div>
+</body>
+</html>

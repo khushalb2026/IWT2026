@@ -1,0 +1,8 @@
+body
+{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh2NAryu0g-dg1nGfgbgPB6c-k7ZuTr4Tw0P58Yhw8Lg&s=10" ); background-repeat: no-repeat; ;
+}
+h1{color: chocolate; background-color: pink; text-align: center;}
+p{color: rgba(165, 42, 42,0.5); text-align: center;}/*rgba includes (a) means opacity */
+/*https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9TeDhV93FK0dDm8Cr_M4OwPZvRHJemrVHe5wpDbPMIw&s=10*/
+/*https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh2NAryu0g-dg1nGfgbgPB6c-k7ZuTr4Tw0P58Yhw8Lg&s=10*/

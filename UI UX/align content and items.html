@@ -1,0 +1,116 @@
+<!-- 
+CSS Flexbox Notes: align-items vs align-content
+
+
+1. Basic Rule (Cross-Axis)
+
+• Dono properties hamesha Cross-Axis par kaam karti hain.
+• flex-direction: row (Default): Cross-Axis Vertical (Top to Bottom) hoti hai.
+• flex-direction: column: Cross-Axis Horizontal (Left to Right) hoti hai.
+• Vertical alignment ka asar dekhne ke liye container mein extra height hona zaroori hai.
+
+2. align-items (Individual Items ke liye)
+
+• Definition: Yeh har ek flex item ko uski apni line (row/column) ke andar cross-axis par align karta hai.
+• Kab kaam karta hai? Single-line aur Multi-line dono layouts mein kaam karta hai.
+• Requirement: Iske liye flex-wrap: wrap ki zaroorat nahi hoti.
+• Main Values:
+	• stretch (Default): Items poori line ki height/width le lete hain.
+	• flex-start: Items apni line ke shuruat (top/left) mein rehte hain.
+	• flex-end: Items apni line ke end (bottom/right) mein chale jaate hain.
+	• center: Items apni line ke bilkul beech mein aa jaate hain.
+	• baseline: Items apne text ki bottom line ke hisaab se align hote hain.
+
+3. align-content (Poori Lines/Rows ke liye)
+
+• Definition: Yeh wrapped items ki poori ki poori lines (tracks) ko ek group maankar container ke andar cross-axis par align karta hai.
+• Kab kaam karta hai? Sirf Multi-line layouts mein kaam karta hai. Single line par iska koi asar nahi hota.
+• Requirement: Iske liye flex-wrap: wrap aur container mein extra space (height/width) hona compulsory hai.
+• Main Values:
+	• stretch (Default): Lines stretch hokar extra space bhar leti hain.
+	• flex-start: Saari lines ek saath container ke top/left mein chipak jaati hain.
+	• flex-end: Saari lines ek saath container ke bottom/right mein chali jaati hain.
+	• center: Saari lines ek saath container ke bilkul beech mein aa jaati hain.
+	• space-between: Pehli line top par, aakhiri line bottom par, aur beech ki lines mein barabar gap.
+	• space-around: Har line ke upar aur neeche barabar space aata hai.
+   -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>align-items vs align-content Difference</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      display: flex;
+      gap: 40px;
+      padding: 20px;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      width: 260px;
+      height: 300px;
+      background-color: lightgray;
+      border: 2px solid black;
+    }
+
+    .box {
+      width: 60px;
+      height: 40px;
+      background-color: steelblue;
+      color: white;
+      margin: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* CASE 1: Sirf align-items lagaya hai */
+    .only-items {
+      /*align-items: flex-start; */
+      align-items: center;
+    }
+
+    /* CASE 2: Sirf align-content lagaya hai */
+    .only-content {
+      /*align-content: flex-start;*/ 
+      align-content: center; /*ye exact */
+    }
+  </style>
+</head>
+<body>
+
+  <!-- BOX 1: align-items: center -->
+  <div>
+    <h3>1. align-items: center</h3>
+    <div class="container only-items">
+      <div class="box" style="height: 80px;">1 (Tall)</div>
+      <div class="box">2</div>
+      <div class="box">3</div>
+      <div class="box">4</div>
+      <div class="box">5</div>
+      <div class="box">6</div>
+    </div>
+  </div>
+
+  <!-- BOX 2: align-content: center -->
+  <div>
+    <h3>2. align-content: center</h3>
+    <div class="container only-content">
+      <div class="box" style="height: 80px;">1 (Tall)</div>
+      <div class="box">2</div>
+      <div class="box">3</div>
+      <div class="box">4</div>
+      <div class="box">5</div>
+      <div class="box">6</div>
+    </div>
+  </div>
+
+</body>
+</html>
+

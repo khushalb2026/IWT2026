@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selector</title>
+    <style>
+        *{color: purple;font-size: 12vw; } /* (*) is a universal selector Targets all elements simultaneously */
+        .a1 {color: red;font-size: 5vw; background-color: aqua; text-align: center;}/* (.a1) is a type of class selector */
+        #genwin{color: brown;font-size: 8vw; background-color: pink; } /*# is a id selector*/ 
+        p{color: black ;font-size: 15vw; background-color: cadetblue;} /*it is a element selector  that it specific select paragraph element (p)*/
+        /*group selector  p,h1 {color: red;font-size: 5vw; background-color: aqua; text-align: center;}*/
+        .parent p{color:blue;}
+    </style>
+</head>
+<body bgcolor="chocolate">
+
+    <h1>SPC Exam</h1>
+    <h1 id="genwin">Wish you Happy Diwali</h1>
+    <h1 class="a1">all is well</h1>
+    <p>Never Tell a Lie</p>
+    <h1 style="font-size: 20vw;">Welcome to Chitkara</h1> <!--Responsive font size (vw)-->
+    <div class="parent">
+        <p>Child paragraph</p>
+    </div>
+    
+    <!--note- inline has highest priority and
+    universal selector has lowest priority-->
+</body>
+</html>
